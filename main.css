@@ -1,0 +1,15 @@
+html {
+    color-scheme: dark;
+}
+
+.dragZone {
+    width: 400px;
+    height: 400px;
+    border: 4px dotted #b7b7b7;
+}
+
+.dragZone--active {
+    background: rgba(245, 161, 60, 0.2);
+    border: 4px dotted #ae7c3e;
+    transition: .2s ease-in-out;
+}
